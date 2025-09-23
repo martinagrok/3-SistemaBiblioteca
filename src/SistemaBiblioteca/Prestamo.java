@@ -30,6 +30,6 @@ public void setFechaFin(int fechaFin) {
 }
 
 public void mostrarInfo() {
-System.out.println( "Fecha de inicio de préstamo: " + fechaInicio + "Fecha de fin de préstamo: " + fechaFin);	
+System.out.println( "Fecha de inicio de préstamo: " + fechaInicio + " Fecha de fin de préstamo: " + fechaFin);	
 }
 }
