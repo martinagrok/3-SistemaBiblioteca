@@ -1,31 +1,31 @@
 package SistemaBiblioteca;
-
+import java.time.LocalDate;
 public class Prestamo {
 //Asociar Libro con Socio
-private int fechaInicio, fechaFin;
+private LocalDate fechaInicio, fechaFin;
 private Socio socio;
 private Libro libro;
 
-public Prestamo (int fechaInicio, int fechaFin, Socio socio, Libro libro) {
+public Prestamo (LocalDate fechaInicio, LocalDate fechaFin, Socio socio, Libro libro) {
 	this.fechaInicio=fechaInicio;
 	this.fechaFin=fechaFin;	
 	this.socio=socio;
 	this.libro=libro;
 }
 
-public int getFechaInicio() {
+public LocalDate getFechaInicio() {
 	return fechaInicio;
 }
 
-public void setFechaInicio(int fechaInicio) {
+public void setFechaInicio(LocalDate fechaInicio) {
 	this.fechaInicio = fechaInicio;
 }
 
-public int getFechaFin() {
+public LocalDate getFechaFin() {
 	return fechaFin;
 }
 
-public void setFechaFin(int fechaFin) {
+public void setFechaFin(LocalDate fechaFin) {
 	this.fechaFin = fechaFin;
 }
 
