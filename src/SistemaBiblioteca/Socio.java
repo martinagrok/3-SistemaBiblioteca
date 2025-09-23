@@ -2,6 +2,23 @@ package SistemaBiblioteca;
 
 public class Socio {
 private String nombre;
+
+public String getNombre() {
+	return nombre;
+}
+
+public void setNombre(String nombre) {
+	this.nombre = nombre;
+}
+
+public int getDni() {
+	return dni;
+}
+
+public void setDni(int dni) {
+	this.dni = dni;
+}
+
 private int dni;
 
 public Socio (String nombre, int dni) {
