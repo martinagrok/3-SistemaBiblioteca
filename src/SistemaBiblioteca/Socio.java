@@ -30,7 +30,7 @@ private int dni;
 
 
 public void mostrarInfo() {
-	System.out.println("Nombre del socio: " + nombre + "DNI: " + dni);
+	System.out.println("Nombre del socio: " + nombre + " DNI: " + dni);
 }
 
 
