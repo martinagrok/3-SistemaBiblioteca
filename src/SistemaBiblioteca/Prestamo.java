@@ -3,10 +3,14 @@ package SistemaBiblioteca;
 public class Prestamo {
 //Asociar Libro con Socio
 private int fechaInicio, fechaFin;
+private Socio socio;
+private Libro libro;
 
-public Prestamo (int fechaInicio, int fechaFin) {
+public Prestamo (int fechaInicio, int fechaFin, Socio socio, Libro libro) {
 	this.fechaInicio=fechaInicio;
 	this.fechaFin=fechaFin;	
+	this.socio=socio;
+	this.libro=libro;
 }
 
 public int getFechaInicio() {
@@ -26,6 +30,6 @@ public void setFechaFin(int fechaFin) {
 }
 
 public void mostrarInfo() {
-System.out.println("Fecha de inicio de préstamo: " + fechaInicio + "Fecha de fin de préstamo: " + fechaFin);	
+System.out.println( "Fecha de inicio de préstamo: " + fechaInicio + "Fecha de fin de préstamo: " + fechaFin);	
 }
 }
