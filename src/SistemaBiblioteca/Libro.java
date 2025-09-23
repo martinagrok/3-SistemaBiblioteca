@@ -33,6 +33,6 @@ public void setIsbn(long isbn) {
 
 
 public void mostrarInfo() {
-	 System.out.println("Título: " + titulo + "Autor: " + autor + "ISBN: " + isbn);
+	 System.out.println("Título: " + titulo + " Autor: " + autor + " ISBN: " + isbn);
 }
 }
